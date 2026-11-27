@@ -11,12 +11,3 @@ The guides live on the wiki:
 - [Updates and Game Passes](https://overflowroblox.wiki/updates)
 
 Contact: contact@overflowroblox.wiki
-
-
-
-
-
-
-
-
-
